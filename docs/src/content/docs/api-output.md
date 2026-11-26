@@ -854,11 +854,8 @@ const data = await sharp(input)
 
 Use these JPEG-XL (JXL) options for output image.
 
-This feature is experimental, please do not use in production systems.
-
-Requires libvips compiled with support for libjxl.
-The prebuilt binaries do not include this - see
-[installing a custom libvips](/install/#custom-libvips).
+For 16 bits per channel output, convert to `rgb16` via
+[toColourspace](/api-colour/#tocolourspace).
 
 
 **Throws**:
